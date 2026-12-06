@@ -1,8 +1,16 @@
 {
  "version": 1,
  "name": "HoloBox Studio",
- "updated": "2026-12-06T16:49:03",
+ "updated": "2026-12-06T16:49:55",
  "items": [
+  {
+   "id": "cubo",
+   "name": "cubo",
+   "file": "items/cubo.gif",
+   "size": 217455,
+   "v": "2caab5eb",
+   "added": 1796572195.958397
+  },
   {
    "id": "galassia",
    "name": "galassia",
