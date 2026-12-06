@@ -1,15 +1,55 @@
 {
  "version": 1,
  "name": "HoloBox Studio",
- "updated": "2026-12-06T16:49:55",
+ "updated": "2026-12-06T16:54:42",
  "items": [
   {
-   "id": "cubo",
-   "name": "cubo",
-   "file": "items/cubo.gif",
-   "size": 217455,
-   "v": "2caab5eb",
-   "added": 1796572195.958397
+   "id": "terra",
+   "name": "terra",
+   "file": "items/terra.gif",
+   "size": 1228759,
+   "v": "6e7b0865",
+   "added": 1796572482.146512
+  },
+  {
+   "id": "sfera-di-luce",
+   "name": "sfera-di-luce",
+   "file": "items/sfera-di-luce.gif",
+   "size": 1085434,
+   "v": "2ad6d93a",
+   "added": 1796572458.5646994
+  },
+  {
+   "id": "sfera-cristallo",
+   "name": "sfera-cristallo",
+   "file": "items/sfera-cristallo.gif",
+   "size": 294446,
+   "v": "960b8c87",
+   "added": 1796572457.1515405
+  },
+  {
+   "id": "pesce",
+   "name": "pesce",
+   "file": "items/pesce.gif",
+   "size": 1204873,
+   "v": "27986f82",
+   "added": 1796572457.0638607
+  },
+  {
+   "id": "morte-nera",
+   "name": "morte-nera",
+   "file": "items/morte-nera.gif",
+   "size": 1102996,
+   "v": "5021461a",
+   "added": 1796572450.4694705
+  },
+  {
+   "id": "hud-radar",
+   "name": "hud-radar",
+   "file": "items/hud-radar.gif",
+   "size": 559371,
+   "v": "03d66800",
+   "added": 1796572423.5365448
   },
   {
    "id": "galassia",
@@ -17,7 +57,7 @@
    "file": "items/galassia.gif",
    "size": 336354,
    "v": "d0787b6e",
-   "added": 1796572143.1670668
+   "added": 1796572409.4450574
   },
   {
    "id": "cuore",
@@ -25,7 +65,15 @@
    "file": "items/cuore.gif",
    "size": 105635,
    "v": "7b4b2477",
-   "added": 1796572143.0119731
+   "added": 1796572409.2910795
+  },
+  {
+   "id": "cubo",
+   "name": "cubo",
+   "file": "items/cubo.gif",
+   "size": 217455,
+   "v": "2caab5eb",
+   "added": 1796572409.226389
   },
   {
    "id": "atomo",
@@ -33,7 +81,7 @@
    "file": "items/atomo.gif",
    "size": 119221,
    "v": "407248f9",
-   "added": 1796572142.9473212
+   "added": 1796572409.100989
   }
  ]
 }
