@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "name": "HoloBox Studio",
+ "updated": "2026-12-06T16:49:03",
+ "items": [
+  {
+   "id": "galassia",
+   "name": "galassia",
+   "file": "items/galassia.gif",
+   "size": 336354,
+   "v": "d0787b6e",
+   "added": 1796572143.1670668
+  },
+  {
+   "id": "cuore",
+   "name": "cuore",
+   "file": "items/cuore.gif",
+   "size": 105635,
+   "v": "7b4b2477",
+   "added": 1796572143.0119731
+  },
+  {
+   "id": "atomo",
+   "name": "atomo",
+   "file": "items/atomo.gif",
+   "size": 119221,
+   "v": "407248f9",
+   "added": 1796572142.9473212
+  }
+ ]
+}
